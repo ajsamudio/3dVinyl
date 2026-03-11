@@ -1,0 +1,655 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Vinyl 3D — The world's most precisely engineered vinyl record. Pure analog sound, reborn in three dimensions." />
+  <meta property="og:title" content="Vinyl 3D — Sound Reimagined" />
+  <meta property="og:description" content="Pure analog sound, reborn in three dimensions." />
+  <title>Vinyl 3D — Sound Reimagined</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/global.css" />
+  <link rel="stylesheet" href="css/index.css" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════════════════════════
+       NAVIGATION
+       ═══════════════════════════════════════════════════════════ -->
+  <nav class="nav" aria-label="Main navigation">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo" aria-label="Vinyl 3D Home">
+        <div class="nav-logo-mark"></div>
+        <span class="nav-logo-text">Vinyl<span> 3D</span></span>
+      </a>
+
+      <ul class="nav-links" role="list">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="index.html#features" class="nav-link">Features</a></li>
+        <li><a href="index.html#specs" class="nav-link">Specs</a></li>
+        <li><a href="about.html" class="nav-link">About</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+      </ul>
+
+      <div class="nav-cta">
+        <a href="#preorder" class="btn btn-primary">Pre-Order Now</a>
+      </div>
+
+      <button class="nav-hamburger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="nav-mobile" aria-hidden="true">
+    <a href="index.html" class="nav-link">Home</a>
+    <a href="index.html#features" class="nav-link">Features</a>
+    <a href="index.html#specs" class="nav-link">Specs</a>
+    <a href="about.html" class="nav-link">About</a>
+    <a href="contact.html" class="nav-link">Contact</a>
+    <a href="#preorder" class="btn btn-primary">Pre-Order Now</a>
+  </div>
+
+
+  <!-- ═══════════════════════════════════════════════════════════
+       HERO — APPLE-STYLE SCROLL ANIMATION
+       ═══════════════════════════════════════════════════════════ -->
+  <section class="hero-scroll-section" aria-label="Product hero">
+
+    <!-- Loading overlay -->
+    <div class="hero-loader">
+      <div class="hero-loader-inner">
+        <div class="hero-loader-logo">
+          <div class="nav-logo-mark" style="width:48px;height:48px;"></div>
+        </div>
+        <p class="label" style="margin-bottom:1.25rem;">Loading Experience</p>
+        <div class="hero-load-track">
+          <div class="hero-load-bar"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Sticky canvas wrapper -->
+    <div class="hero-canvas-wrap">
+      <canvas id="vinyl-canvas" aria-label="3D vinyl animation"></canvas>
+
+      <!-- Gradient overlay — bottom fade into dark -->
+      <div class="hero-canvas-grad"></div>
+
+      <!-- Floating text layers (controlled by JS parallax) -->
+      <div class="hero-text-intro">
+        <span class="label">Introducing Vinyl 3D</span>
+        <h1 class="display-xl">Sound<br /><em class="text-gold-gradient">Reimagined.</em></h1>
+      </div>
+
+      <div class="hero-text-mid">
+        <p class="display-md">Every groove.<br />Every detail.<br />Engineered to perfection.</p>
+      </div>
+
+      <div class="hero-text-end">
+        <span class="label">Available This Season</span>
+        <p class="display-md">The future of analog<br />has arrived.</p>
+        <div class="hero-cta-row">
+          <a href="#preorder" class="btn btn-primary btn-lg">Pre-Order Now</a>
+          <a href="#features" class="btn btn-outline btn-lg">Explore Features</a>
+        </div>
+      </div>
+
+      <!-- Scroll hint -->
+      <div class="hero-scroll-hint">
+        <div class="hero-scroll-line"></div>
+        <span>Scroll to explore</span>
+      </div>
+    </div>
+
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════════════════════
+       INTRO STATEMENT
+       ═══════════════════════════════════════════════════════════ -->
+  <section class="section intro-section" aria-labelledby="intro-heading">
+    <div class="container">
+      <div class="intro-grid">
+        <div class="intro-left reveal">
+          <span class="label">A New Standard</span>
+          <h2 id="intro-heading" class="display-lg" style="margin-top:1rem;">
+            Not just a record.<br />A <em class="text-gold-gradient">masterpiece.</em>
+          </h2>
+        </div>
+        <div class="intro-right reveal reveal-delay-2">
+          <p class="body-lg" style="color:var(--text-muted);">
+            For decades, audiophiles have chased the perfect sound — that warm,
+            rich resonance that digital can never replicate. Vinyl 3D doesn't just
+            meet that standard. It shatters it.
+          </p>
+          <p class="body-lg" style="color:var(--text-muted);margin-top:1.25rem;">
+            By combining precision 3D-engineered groove architecture with
+            ultra-premium compound formulations, Vinyl 3D delivers a listening
+            experience so immersive, so visceral, you won't just hear the music —
+            you'll feel every breath, every note, every silence.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-line"></div>
+
+
+  <!-- ═══════════════════════════════════════════════════════════
+       STATS BAR
+       ═══════════════════════════════════════════════════════════ -->
+  <section class="stats-section section-sm" aria-label="Key statistics">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-item reveal">
+          <div class="stat-number">
+            <span data-target="192" data-suffix="">192</span>
+          </div>
+          <div class="stat-label">3D render layers</div>
+        </div>
+        <div class="stat-item reveal reveal-delay-1">
+          <div class="stat-divider"></div>
+          <div class="stat-number">
+            <span data-target="0.3" data-suffix="μm">0.3μm</span>
+          </div>
+          <div class="stat-label">Groove precision</div>
+        </div>
+        <div class="stat-item reveal reveal-delay-2">
+          <div class="stat-divider"></div>
+          <div class="stat-number">
+            <span data-target="96" data-suffix="dB">96dB</span>
+          </div>
+          <div class="stat-label">Dynamic range</div>
+        </div>
+        <div class="stat-item reveal reveal-delay-3">
+          <div class="stat-divider"></div>
+          <div class="stat-number">
+            <span data-target="33" data-suffix="">&lt;0.033%</span>
+          </div>
+          <div class="stat-label">Wow &amp; flutter</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-line"></div>
+
+
+  <!-- ═══════════════════════════════════════════════════════════
+       FEATURES
+       ═══════════════════════════════════════════════════════════ -->
+  <section class="section features-section" id="features" aria-labelledby="features-heading">
+    <div class="container">
+
+      <div class="section-header reveal">
+        <span class="label">What Sets Us Apart</span>
+        <h2 id="features-heading" class="display-lg" style="margin-top:0.75rem;">
+          Engineered for the<br />discerning listener.
+        </h2>
+        <div class="gold-divider"></div>
+        <p class="body-lg" style="color:var(--text-muted);margin-top:1.5rem;">
+          Every component of Vinyl 3D has been obsessively designed,
+          tested, and refined to deliver sonic perfection in physical form.
+        </p>
+      </div>
+
+      <div class="features-grid">
+
+        <div class="feature-card reveal" data-tilt>
+          <div class="feature-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="3"/>
+              <line x1="12" y1="2" x2="12" y2="5"/><line x1="12" y1="19" x2="12" y2="22"/>
+              <line x1="2" y1="12" x2="5" y2="12"/><line x1="19" y1="12" x2="22" y2="12"/>
+            </svg>
+          </div>
+          <h3 class="feature-title">3D Groove Architecture™</h3>
+          <p class="feature-desc">
+            Our proprietary micro-sculpting process creates groove walls with
+            sub-micron precision, eliminating the distortion artifacts that
+            have plagued analog audio for over a century. The result is an
+            unprecedented signal-to-noise ratio you can actually hear.
+          </p>
+          <div class="feature-tag">Patented Technology</div>
+        </div>
+
+        <div class="feature-card reveal reveal-delay-1" data-tilt>
+          <div class="feature-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
+            </svg>
+          </div>
+          <h3 class="feature-title">Ultra-Pure Compound</h3>
+          <p class="feature-desc">
+            Formulated from pharmaceutical-grade polymers and graphene-infused
+            substrates, our proprietary compound achieves a surface hardness
+            index 40% higher than conventional vinyl — dramatically reducing
+            stylus wear while preserving your record's integrity for generations.
+          </p>
+          <div class="feature-tag">Materials Science</div>
+        </div>
+
+        <div class="feature-card reveal reveal-delay-2" data-tilt>
+          <div class="feature-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/>
+            </svg>
+          </div>
+          <h3 class="feature-title">Zero-Resonance Core</h3>
+          <p class="feature-desc">
+            A multilayer damping core — borrowed from aerospace vibration
+            isolation technology — absorbs turntable-induced resonance before
+            it reaches your music. What you hear is pure signal, untainted
+            by the mechanical world beneath it.
+          </p>
+          <div class="feature-tag">Aerospace-Derived</div>
+        </div>
+
+        <div class="feature-card reveal reveal-delay-3" data-tilt>
+          <div class="feature-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/>
+            </svg>
+          </div>
+          <h3 class="feature-title">Perfect Weight Balance</h3>
+          <p class="feature-desc">
+            Each record is lathe-balanced to a tolerance of ±0.02 grams —
+            a standard previously achievable only in precision optical discs.
+            This eliminates wow and flutter at the source, not through
+            electronic correction, ensuring the purest possible playback.
+          </p>
+          <div class="feature-tag">Precision Engineering</div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <div class="section-line"></div>
+
+
+  <!-- ═══════════════════════════════════════════════════════════
+       FULL-WIDTH STATEMENT
+       ═══════════════════════════════════════════════════════════ -->
+  <section class="statement-section section" aria-label="Brand statement">
+    <div class="container">
+      <div class="statement-inner reveal">
+        <span class="label">Our Philosophy</span>
+        <blockquote class="statement-quote">
+          "The medium <em>is</em> the message. When the medium is perfect,
+          the message becomes transcendent."
+        </blockquote>
+        <p class="body-lg" style="color:var(--text-muted);max-width:600px;margin:0 auto;">
+          Vinyl 3D was born from a singular obsession: that analog audio,
+          treated with the same engineering rigor as aerospace components,
+          could become not just good — but definitively, irreplaceable,
+          irreducibly <em>perfect</em>.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-line"></div>
+
+
+  <!-- ═══════════════════════════════════════════════════════════
+       TECHNICAL SPECS
+       ═══════════════════════════════════════════════════════════ -->
+  <section class="section specs-section" id="specs" aria-labelledby="specs-heading">
+    <div class="container">
+
+      <div class="section-header reveal">
+        <span class="label">Technical Specifications</span>
+        <h2 id="specs-heading" class="display-lg" style="margin-top:0.75rem;">
+          Every number tells<br />a story of precision.
+        </h2>
+        <div class="gold-divider"></div>
+      </div>
+
+      <div class="specs-layout">
+        <div class="specs-visual reveal">
+          <div class="specs-ring-wrap">
+            <div class="specs-ring specs-ring-1"></div>
+            <div class="specs-ring specs-ring-2"></div>
+            <div class="specs-ring specs-ring-3"></div>
+            <div class="specs-ring-label">Vinyl 3D</div>
+          </div>
+        </div>
+
+        <div class="specs-table-wrap reveal reveal-delay-2">
+          <div class="specs-group">
+            <h4 class="specs-group-title">Audio Performance</h4>
+            <div class="spec-row">
+              <span class="spec-key">Frequency Response</span>
+              <span class="spec-val">20 Hz – 22 kHz ±0.5 dB</span>
+            </div>
+            <div class="spec-row">
+              <span class="spec-key">Dynamic Range</span>
+              <span class="spec-val">96 dB (A-weighted)</span>
+            </div>
+            <div class="spec-row">
+              <span class="spec-key">Signal-to-Noise Ratio</span>
+              <span class="spec-val">&gt;78 dB</span>
+            </div>
+            <div class="spec-row">
+              <span class="spec-key">Total Harmonic Distortion</span>
+              <span class="spec-val">&lt;0.5% @ 1 kHz</span>
+            </div>
+            <div class="spec-row">
+              <span class="spec-key">Wow &amp; Flutter</span>
+              <span class="spec-val">&lt;0.033% WRMS</span>
+            </div>
+          </div>
+
+          <div class="specs-group">
+            <h4 class="specs-group-title">Physical</h4>
+            <div class="spec-row">
+              <span class="spec-key">Diameter</span>
+              <span class="spec-val">12 in (305 mm)</span>
+            </div>
+            <div class="spec-row">
+              <span class="spec-key">Weight</span>
+              <span class="spec-val">180g audiophile grade</span>
+            </div>
+            <div class="spec-row">
+              <span class="spec-key">Groove Precision</span>
+              <span class="spec-val">0.3 μm wall tolerance</span>
+            </div>
+            <div class="spec-row">
+              <span class="spec-key">Surface Compound</span>
+              <span class="spec-val">Graphene-infused polymer</span>
+            </div>
+            <div class="spec-row">
+              <span class="spec-key">Core Layers</span>
+              <span class="spec-val">7-layer damping matrix</span>
+            </div>
+          </div>
+
+          <div class="specs-group">
+            <h4 class="specs-group-title">Production</h4>
+            <div class="spec-row">
+              <span class="spec-key">Mastering</span>
+              <span class="spec-val">Direct Metal Mastering (DMM)</span>
+            </div>
+            <div class="spec-row">
+              <span class="spec-key">Pressing</span>
+              <span class="spec-val">180g audiophile standard</span>
+            </div>
+            <div class="spec-row">
+              <span class="spec-key">Quality Control</span>
+              <span class="spec-val">100% laser-inspected</span>
+            </div>
+            <div class="spec-row">
+              <span class="spec-key">Packaging</span>
+              <span class="spec-val">Anti-static inner + rigid outer</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <div class="section-line"></div>
+
+
+  <!-- ═══════════════════════════════════════════════════════════
+       TESTIMONIALS
+       ═══════════════════════════════════════════════════════════ -->
+  <section class="section testimonials-section" id="testimonials" aria-labelledby="testimonials-heading">
+    <div class="container">
+
+      <div class="section-header reveal">
+        <span class="label">What Listeners Are Saying</span>
+        <h2 id="testimonials-heading" class="display-lg" style="margin-top:0.75rem;">
+          Heard by the best.<br />Loved by all.
+        </h2>
+        <div class="gold-divider"></div>
+      </div>
+
+      <div class="testimonials-grid">
+
+        <div class="testimonial-card reveal" data-tilt>
+          <div class="testimonial-stars">★★★★★</div>
+          <blockquote class="testimonial-quote">
+            "I've been collecting records for thirty years. I thought I'd
+            heard everything. Vinyl 3D proved me wrong in the first
+            thirty seconds. The spatial clarity, the warmth — it's
+            genuinely unlike anything I've experienced."
+          </blockquote>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">MR</div>
+            <div>
+              <div class="testimonial-name">Marcus Reid</div>
+              <div class="testimonial-role">Audiophile &amp; Record Collector, NYC</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card reveal reveal-delay-1" data-tilt>
+          <div class="testimonial-stars">★★★★★</div>
+          <blockquote class="testimonial-quote">
+            "As a mastering engineer, I'm extraordinarily picky about
+            playback medium. Vinyl 3D captures the full dynamic envelope
+            of my masters with a fidelity I've never seen from a pressed
+            record. This is a genuine technical achievement."
+          </blockquote>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">SC</div>
+            <div>
+              <div class="testimonial-name">Sofia Chen</div>
+              <div class="testimonial-role">Grammy-Winning Mastering Engineer</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card reveal reveal-delay-2" data-tilt>
+          <div class="testimonial-stars">★★★★★</div>
+          <blockquote class="testimonial-quote">
+            "I tested Vinyl 3D against a reference pressing on a
+            $40,000 turntable setup. The difference wasn't subtle.
+            The 3D groove technology genuinely retrieves information
+            from the source that conventional records leave behind.
+            Remarkable engineering."
+          </blockquote>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">DP</div>
+            <div>
+              <div class="testimonial-name">Dr. David Park</div>
+              <div class="testimonial-role">Audio Engineer &amp; Reviewer, Stereophile</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <div class="section-line"></div>
+
+
+  <!-- ═══════════════════════════════════════════════════════════
+       PRE-ORDER CTA
+       ═══════════════════════════════════════════════════════════ -->
+  <section class="section preorder-section" id="preorder" aria-labelledby="preorder-heading">
+    <div class="container">
+      <div class="preorder-inner reveal">
+
+        <div class="preorder-badge">Limited First Edition</div>
+
+        <h2 id="preorder-heading" class="display-lg" style="margin-top:1.25rem;">
+          Be first.<br />Be <em class="text-gold-gradient">extraordinary.</em>
+        </h2>
+
+        <p class="body-lg" style="color:var(--text-muted);max-width:520px;margin:1.5rem auto 0;">
+          The inaugural Vinyl 3D run is limited to <strong style="color:var(--text);">5,000 numbered units</strong>
+          worldwide. Each record arrives in premium packaging with a certificate of
+          authenticity and a direct line to our acoustic engineering team.
+        </p>
+
+        <div class="preorder-pricing">
+          <div class="price-tag">
+            <div class="price-label">Starting at</div>
+            <div class="price-amount">$149<span class="price-unit">/record</span></div>
+          </div>
+          <div class="price-divider"></div>
+          <div class="price-details">
+            <div class="price-detail-item">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="20 6 9 17 4 12"/>
+              </svg>
+              Free worldwide shipping
+            </div>
+            <div class="price-detail-item">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="20 6 9 17 4 12"/>
+              </svg>
+              30-day listening guarantee
+            </div>
+            <div class="price-detail-item">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="20 6 9 17 4 12"/>
+              </svg>
+              Certificate of authenticity
+            </div>
+            <div class="price-detail-item">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="20 6 9 17 4 12"/>
+              </svg>
+              Lifetime technical support
+            </div>
+          </div>
+        </div>
+
+        <div class="preorder-form">
+          <form class="preorder-email-form" onsubmit="handlePreorder(event)">
+            <input
+              type="email"
+              placeholder="Enter your email address"
+              class="preorder-input"
+              required
+              aria-label="Email address for pre-order"
+            />
+            <button type="submit" class="btn btn-primary btn-lg">Reserve My Copy</button>
+          </form>
+          <p class="preorder-note">
+            By reserving, you agree to our
+            <a href="#" style="color:var(--gold);">Terms &amp; Privacy Policy</a>.
+            No charge until your record ships.
+          </p>
+        </div>
+
+        <div class="preorder-units">
+          <div class="units-bar">
+            <div class="units-fill" style="width: 67%;"></div>
+          </div>
+          <p class="units-label">
+            <strong style="color:var(--gold);">3,350 of 5,000</strong> units reserved —
+            <span style="color:var(--text-muted);">1,650 remaining</span>
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════════════════════
+       FOOTER
+       ═══════════════════════════════════════════════════════════ -->
+  <footer class="footer" role="contentinfo">
+    <div class="footer-grid">
+
+      <div class="footer-brand">
+        <a href="index.html" class="nav-logo">
+          <div class="nav-logo-mark"></div>
+          <span class="nav-logo-text">Vinyl<span> 3D</span></span>
+        </a>
+        <p>
+          The world's most precisely engineered vinyl record.
+          Pure analog sound, reborn in three dimensions.
+          Crafted for those who refuse to compromise.
+        </p>
+        <div class="footer-social">
+          <a href="#" class="social-icon" aria-label="Instagram">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+          </a>
+          <a href="#" class="social-icon" aria-label="Twitter / X">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          </a>
+          <a href="#" class="social-icon" aria-label="YouTube">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.97C18.88 4 12 4 12 4s-6.88 0-8.59.45A2.78 2.78 0 0 0 1.46 6.42 29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58A2.78 2.78 0 0 0 3.41 19.6C5.12 20 12 20 12 20s6.88 0 8.59-.45a2.78 2.78 0 0 0 1.95-1.95A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Product</h4>
+        <ul>
+          <li><a href="#features">Features</a></li>
+          <li><a href="#specs">Specifications</a></li>
+          <li><a href="#testimonials">Reviews</a></li>
+          <li><a href="#preorder">Pre-Order</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="about.html#mission">Our Mission</a></li>
+          <li><a href="about.html#team">The Team</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Support</h4>
+        <ul>
+          <li><a href="contact.html">Get in Touch</a></li>
+          <li><a href="#">FAQ</a></li>
+          <li><a href="#">Shipping Info</a></li>
+          <li><a href="#">Return Policy</a></li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2026 Vinyl 3D. All rights reserved.</p>
+      <div class="footer-bottom-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+        <a href="#">Cookie Policy</a>
+      </div>
+    </div>
+  </footer>
+
+
+  <!-- Scripts -->
+  <script src="js/scroll-animation.js"></script>
+  <script src="js/global.js"></script>
+  <script>
+    function handlePreorder(e) {
+      e.preventDefault();
+      const input = e.target.querySelector('input[type="email"]');
+      const btn = e.target.querySelector('button');
+      btn.textContent = 'Reserved ✓';
+      btn.style.background = 'linear-gradient(135deg, #4caf50, #2e7d32)';
+      input.value = '';
+      input.placeholder = 'You\'re on the list. We\'ll be in touch.';
+      input.disabled = true;
+    }
+  </script>
+
+</body>
+</html>
