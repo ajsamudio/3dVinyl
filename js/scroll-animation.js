@@ -137,7 +137,8 @@
       const alpha = p < 0.2 ? 1 : Math.max(0, 1 - (p - 0.2) / 0.15);
       const y     = p * -80;
       intro.style.opacity   = alpha;
-      intro.style.transform = `translateY(${y}px)`;
+      // Preserve both X centering and the CSS vertical -50% offset
+      intro.style.transform = `translateX(-50%) translateY(calc(-50% + ${y}px))`;
     }
 
     const mid = document.querySelector('.hero-text-mid');
@@ -146,14 +147,16 @@
       const fadeOut = Math.max(0, 1 - Math.max(0, (p - 0.6) / 0.15));
       const alpha   = fadeIn * fadeOut;
       mid.style.opacity   = alpha;
-      mid.style.transform = `translateY(${(1 - fadeIn) * 40}px)`;
+      // Preserve X centering alongside the Y parallax
+      mid.style.transform = `translateX(-50%) translateY(${(1 - fadeIn) * 40}px)`;
     }
 
     const end = document.querySelector('.hero-text-end');
     if (end) {
       const alpha = Math.max(0, Math.min(1, (p - 0.75) / 0.2));
       end.style.opacity   = alpha;
-      end.style.transform = `translateY(${(1 - alpha) * 30}px)`;
+      // Preserve X centering alongside the Y parallax
+      end.style.transform = `translateX(-50%) translateY(${(1 - alpha) * 30}px)`;
     }
 
     const hint = document.querySelector('.hero-scroll-hint');
