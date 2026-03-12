@@ -656,3 +656,39 @@ ul, ol {
   background: rgba(201, 168, 76, 0.25);
   color: var(--text);
 }
+
+/* ── Mobile Section Padding ─────────────────────────────────── */
+@media (max-width: 768px) {
+  .section {
+    padding: 4rem 1.25rem;
+  }
+
+  .section-sm {
+    padding: 2.5rem 1.25rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .section {
+    padding: 3rem 1rem;
+  }
+
+  .section-sm {
+    padding: 2rem 1rem;
+  }
+
+  .btn-lg {
+    padding: 0.9rem 1.75rem;
+    font-size: 0.875rem;
+  }
+
+  /* Nav padding tighter on small screens */
+  .nav {
+    padding: 0 1rem;
+  }
+
+  /* Prevent display-xl from overflowing narrow viewports */
+  .display-xl {
+    font-size: clamp(2.25rem, 10vw, 4rem);
+  }
+}

@@ -809,3 +809,84 @@
     display: none;
   }
 }
+
+/* ═══════════════════════════════════════════════════════════════
+   MOBILE RESPONSIVE (≤ 768px)
+   ═══════════════════════════════════════════════════════════════ */
+@media (max-width: 768px) {
+  /* Hero: reduce scroll height so it doesn't feel endless */
+  .hero-scroll-section {
+    height: 420vh;
+  }
+
+  /* CTA buttons stack vertically */
+  .hero-cta-row {
+    flex-direction: column;
+    align-items: center;
+    gap: 0.75rem;
+  }
+
+  .hero-cta-row .btn {
+    width: min(320px, 90vw);
+    justify-content: center;
+  }
+
+  /* End text panel: push up slightly so CTA clears nav-safe zone */
+  .hero-text-end {
+    bottom: 8%;
+  }
+
+  /* Stats: 2-column on mobile */
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* Hide the vertical dividers that don't make sense in 2-col */
+  .stat-item:nth-child(3) .stat-divider {
+    display: none;
+  }
+
+  /* Statement: hide the oversized quote glyph that clips on narrow screens */
+  .statement-quote::before {
+    display: none;
+  }
+
+  /* Testimonials: full-width single column */
+  .testimonials-grid {
+    grid-template-columns: 1fr;
+    max-width: 100%;
+  }
+
+  /* Feature cards: full-width */
+  .features-grid {
+    grid-template-columns: 1fr;
+  }
+
+  /* Spec ring: smaller on mobile */
+  .specs-ring-wrap {
+    width: 200px;
+    height: 200px;
+  }
+}
+
+@media (max-width: 480px) {
+  /* Even shorter scroll height on small phones */
+  .hero-scroll-section {
+    height: 360vh;
+  }
+
+  /* Tighten up feature card padding */
+  .feature-card {
+    padding: 1.75rem;
+  }
+
+  /* Tighten testimonial card padding */
+  .testimonial-card {
+    padding: 1.5rem;
+  }
+
+  /* Price amount slightly smaller */
+  .price-amount {
+    font-size: 2.75rem;
+  }
+}
